@@ -104,7 +104,6 @@ public record MarcFieldName(
    */
   public String labelAlias() {
     if (isPositionTarget()) {
-      // Field names carry the leader as lowercase "ldr"; people write it "LDR".
       String label = "MARC %s/%02d".formatted(isLeader() ? "LDR" : tag, position);
       return position.equals(endPosition) ? label : label + "-%02d".formatted(endPosition);
     }
