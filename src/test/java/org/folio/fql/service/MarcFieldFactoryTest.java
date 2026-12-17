@@ -102,15 +102,15 @@ class MarcFieldFactoryTest {
     "marc_008_p35_37,     ,         008, 35,       37,          MARC 008/35-37",
     "marc_006_p00,        ,         006, 0,        0,           MARC 006/00",
     "marc_007_p01,        ,         007, 1,        1,           MARC 007/01",
-    "marc_ldr_p06,        ,         ldr, 6,        6,           MARC ldr/06",
-    "marc_ldr_p00_04,     ,         ldr, 0,        4,           MARC ldr/00-04",
-    "MARC_LDR_P06,        ,         ldr, 6,        6,           MARC ldr/06",
+    "marc_ldr_p06,        ,         ldr, 6,        6,           MARC LDR/06",
+    "marc_ldr_p00_04,     ,         ldr, 0,        4,           MARC LDR/00-04",
+    "MARC_LDR_P06,        ,         ldr, 6,        6,           MARC LDR/06",
     "marc_005_p00_03,     ,         005, 0,        3,           MARC 005/00-03",
     // beyond the 40-character 008 spec, still accepted
     "marc_008_p45,        ,         008, 45,       45,          MARC 008/45",
     "marc_008_p00_99,     ,         008, 0,        99,          MARC 008/00-99",
     "marc_bib.marc_008_p06,    marc_bib, 008, 6,   6,           MARC 008/06",
-    "marc_bib.marc_ldr_p00_04, marc_bib, ldr, 0,   4,           MARC ldr/00-04"
+    "marc_bib.marc_ldr_p00_04, marc_bib, ldr, 0,   4,           MARC LDR/00-04"
   })
   void shouldParsePositionForms(String fieldName, String source, String tag, Integer position, Integer endPosition,
                                 String labelAlias) {
